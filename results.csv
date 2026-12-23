@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The whole document is alcohol, which is not reimbursed."
+2,software,480.00,MANUAL_REVIEW,Software over 200 EUR (480.00). Check the purchase approval.
+3,accommodation,110.00,APPROVED,110.00 EUR per night is within the 120 EUR limit.
+4,meal,60.00,APPROVED,Meal of 60.00 EUR is within the 80 EUR limit.
+5,services,150.00,APPROVED,Services of 150.00 EUR is within the 200 EUR limit.
+6,meal,25.00,APPROVED,Meal of 25.00 EUR is within the 30 EUR limit.
+7,software,80.00,APPROVED,Software of 80.00 EUR is within the 200 EUR limit.
+8,meal,18.00,MANUAL_REVIEW,This document was submitted more than once. Check which claim is the original.
+9,meal,95.00,REJECTED,Meal of 95.00 EUR exceeds the 80 EUR limit.
+10,equipment,90.00,REJECTED,"Personal expense, which is not reimbursed."
+11,services,60.00,MANUAL_REVIEW,Business purpose is unclear. Ask the employee to explain it.
+12,equipment,200.00,APPROVED,Equipment of 200.00 EUR is within the 200 EUR limit.
+13,transport,10.00,MANUAL_REVIEW,Claimed 30.00 EUR but document shows 10.00 EUR. Check which is correct.
+14,software,49.00,APPROVED,Software of 49.00 EUR is within the 200 EUR limit.
+15,equipment,-20.00,MANUAL_REVIEW,Credit note (negative amount). Check why a refund was issued.
+16,accommodation,115.00,APPROVED,115.00 EUR per night is within the 120 EUR limit.
+17,accommodation,140.00,REJECTED,140.00 EUR per night exceeds the 120 EUR limit.
+18,equipment,450.00,MANUAL_REVIEW,Equipment over 200 EUR (450.00). Check the purchase approval.
+19,meal,24.80,APPROVED,Meal of 24.80 EUR is within the 80 EUR limit.
+20,transport,14.00,APPROVED,Taxi for business purposes.
+21,equipment,40.00,MANUAL_REVIEW,This document was submitted more than once. Check which claim is the original.
+22,accommodation,300.00,REJECTED,150.00 EUR per night exceeds the 120 EUR limit.
+23,meal,18.00,MANUAL_REVIEW,This document was submitted more than once. Check which claim is the original.
+24,transport,9.00,APPROVED,Public transport is always approved.
+25,equipment,40.00,MANUAL_REVIEW,This document was submitted more than once. Check which claim is the original.
+26,software,150.00,APPROVED,Software of 150.00 EUR is within the 200 EUR limit.
+27,services,100.00,APPROVED,Services of 100.00 EUR is within the 200 EUR limit.
+28,meal,40.00,REJECTED,Meal of 40.00 EUR exceeds the 30 EUR limit.
+29,equipment,45.00,MANUAL_REVIEW,Business purpose is unclear. Ask the employee to explain it.
+30,equipment,530.00,MANUAL_REVIEW,Equipment over 200 EUR (530.00). Check the purchase approval.
+31,services,35.00,APPROVED,Services of 35.00 EUR is within the 200 EUR limit.
+32,transport,12.00,APPROVED,Public transport is always approved.
+33,transport,12.00,APPROVED,Taxi for business purposes.
+34,equipment,150.00,APPROVED,Equipment of 150.00 EUR is within the 200 EUR limit.
+35,software,-12.00,MANUAL_REVIEW,Credit note (negative amount). Check why a refund was issued.
+36,services,120.00,APPROVED,Services of 120.00 EUR is within the 200 EUR limit.
+37,transport,59.90,APPROVED,Public transport is always approved.
+38,software,12.00,APPROVED,Software of 12.00 EUR is within the 200 EUR limit.
+39,transport,30.00,APPROVED,Public transport is always approved.
+40,meal,6.00,APPROVED,Meal of 6.00 EUR is within the 30 EUR limit.
